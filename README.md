@@ -1,0 +1,1 @@
+Python script that generates lists of Codeforces problems filtered by rating, showing how many of the top users (or custom user list) have solved each problem, along with tags and direct links. Supports exporting results to CSV or Markdown, making it easy to organize competitive programming practice and study.
